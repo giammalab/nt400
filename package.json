@@ -1,0 +1,48 @@
+{
+  "name": "nt400",
+  "version": "0.7.0",
+  "description": "Node.js toolbox for IBM i (AS/400)",
+  "license": "MIT",
+  "author": "Luca Giammattei <nodetoolsforibmi@gmail.com>",
+  "homepage": "https://github.com/giammalab/nt400#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/giammalab/nt400.git"
+  },
+  "bugs": {
+    "url": "https://github.com/giammalab/nt400/issues",
+    "email": "nodetoolsforibmi@gmail.com"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ibm i",
+    "as400",
+    "iseries",
+    "db2",
+    "jt400"
+  ],
+  "scripts": {
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "gen:ccsid": "tsc && node build/scripts/gen-ccsid-tables.js",
+    "test:integration": "jest --selectProjects integration --"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.19.40",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  }
+}

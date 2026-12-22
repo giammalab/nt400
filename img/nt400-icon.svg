@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="425 45 170 170" width="512" height="512">
+  <title>nt400</title>
+  <polygon points="510,50 579.3,90 579.3,170 510,210 440.7,170 440.7,90" fill="#5FA04E"/>
+  <polygon points="510,78 555,104 555,156 510,182 465,156 465,104" fill="#1F70C1"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M493,102 V124 M493,110 A8,8 0 0 1 509,110 V124"/>
+    <path d="M519,96 V118 A6,6 0 0 0 525,124 H527 M514,104 H527"/>
+    <path d="M494,158 V134 L484,151 H499"/>
+    <rect x="503" y="134" width="14" height="24" rx="7"/>
+    <rect x="522" y="134" width="14" height="24" rx="7"/>
+  </g>
+</svg>
