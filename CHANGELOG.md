@@ -4,7 +4,7 @@ All notable changes to nt400 are listed here. The project follows
 [Semantic Versioning](https://semver.org/): before 1.0, a new minor version
 (0.8, 0.9, ...) may change the API.
 
-## [0.7.0] - Unreleased
+## [0.7.0] - 2026-12-22
 
 First public release.
 
